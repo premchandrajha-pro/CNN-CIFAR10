@@ -4,9 +4,9 @@ This project implements a Convolutional Neural Network (CNN) for image classific
 The model is trained to classify images into 10 different categories and achieves an accuracy of 74.74%.
 
 📌 Project Overview
- 🔍 Dataset: CIFAR-10
- 🧠 Model: Convolutional Neural Network (CNN)
- 🎯 Task: Image Classification
+ 🔍 Dataset: CIFAR-10,
+ 🧠 Model: Convolutional Neural Network (CNN),
+ 🎯 Task: Image Classification,
  📈 Accuracy Achieved: 74.74%
 
 🗂️ Dataset Description
